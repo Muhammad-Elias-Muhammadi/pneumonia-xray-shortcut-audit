@@ -1,0 +1,7 @@
+factor,comparison,metric,effect (pp),95% CI low (pp),95% CI high (pp),CI excludes 0
+class weights,on vs off,auc,0.0063842757348103124,-0.0444396731552958,0.06351580283645669,False
+class weights,on vs off,rare_class_recall,1.6782407407407403,0.8053571706421441,2.575162603424626,True
+augmentation,geometric + photometric vs none,auc,-0.5096351077500987,-1.2322990647679584,0.010833039856911676,False
+augmentation,geometric + photometric vs none,rare_class_recall,-2.6909722222222228,-4.310610898254576,-1.4044697417701555,True
+augmentation,+ MixUp/CutMix vs none,auc,-0.00038614570976314155,-0.2095100019262886,0.18545017236672204,False
+augmentation,+ MixUp/CutMix vs none,rare_class_recall,-2.864583333333333,-4.529935275080909,-1.437006486181613,True

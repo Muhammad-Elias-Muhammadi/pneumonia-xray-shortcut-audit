@@ -1,0 +1,4 @@
+model,calibration AUC,evaluation AUC
+ensemble (9 passes),0.9885395763656633,0.9860362787356322
+"small CNN, labels only",0.9736677814938685,0.9767196479885057
+"small CNN, distilled",0.9801337792642141,0.9740256824712643

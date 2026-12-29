@@ -1,0 +1,25 @@
+{
+  "classes": [
+    "NORMAL",
+    "PNEUMONIA"
+  ],
+  "model_files": [
+    "convnext_tiny_tuned.torchscript.pt",
+    "resnet18_scratch.torchscript.pt",
+    "small_cnn.torchscript.pt"
+  ],
+  "input": "greyscale, resized to 256 x 256 by stretching (no crop, no padding), uint8 0-255, shape (B, 1, 256, 256)",
+  "resize": {
+    "size": 256,
+    "mode": "squash",
+    "jpeg_draft_decode": true
+  },
+  "output": "P(pneumonia) per model, averaged over centre, full and zoom views; average the models",
+  "temperature": 0.3555,
+  "thresholds": {
+    "screening (sensitivity 0.95 on calibration part)": 0.7062,
+    "balanced (Youden)": 0.7593,
+    "rule-in (specificity 0.90 on calibration part)": 0.418
+  },
+  "trained_on": "Kermany et al. 2018 paediatric chest X-rays (Guangzhou), ages 1-5. External test on VinDr-PCXR: AUC 0.722; do not reuse the thresholds on images from other hospitals."
+}

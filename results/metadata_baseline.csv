@@ -1,0 +1,5 @@
+data,features,model,pool (grouped CV),test_calibration,test
+original files,7,logistic regression,0.9997,0.8126,0.7689
+original files,7,random forest,0.9996,0.8199,0.8063
+re-encoded at q75,7,logistic regression,0.9392,0.9191,0.8806
+re-encoded at q75,7,random forest,0.947,0.9021,0.8844

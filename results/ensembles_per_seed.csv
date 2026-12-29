@@ -1,0 +1,11 @@
+variant,seed,members,calibration AUC,evaluation AUC
+original,0,"convnext_tiny_tuned, resnet18_scratch, small_cnn",0.9885395763656633,0.9860362787356322
+original,1,"small_cnn, convnext_tiny_tuned, resnet18_scratch",0.9888071348940914,0.9859464798850575
+original,2,"small_cnn, resnet18_scratch, densenet121",0.9883166109253066,0.9821749281609196
+original,3,"small_cnn, resnet18_scratch, resnet18",0.9854626532887403,0.9795258620689655
+original,4,"convnext_tiny_tuned, resnet18_scratch, convnext_tiny",0.9890301003344482,0.9900772270114943
+uniform_q75,0,"densenet121, convnext_tiny, small_cnn",0.9881382385730212,0.9857219827586207
+uniform_q75,1,"convnext_tiny, resnet18_scratch, small_cnn",0.9852842809364549,0.9810075431034482
+uniform_q75,2,"resnet18, convnext_tiny, convnext_tiny_tuned",0.9914381270903011,0.9927262931034483
+uniform_q75,3,"convnext_tiny_tuned, densenet121, resnet18",0.9869788182831661,0.9885955459770115
+uniform_q75,4,"convnext_tiny_tuned, resnet18_scratch, densenet121",0.9907692307692306,0.9903915229885059

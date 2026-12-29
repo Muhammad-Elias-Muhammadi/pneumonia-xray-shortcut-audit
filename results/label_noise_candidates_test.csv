@@ -1,0 +1,11 @@
+path,given_label,suggested_label,p_given
+chest_xray/test/NORMAL/NORMAL2-IM-0232-0001.jpeg,Normal,Pneumonia,0.0020507434383034706
+chest_xray/test/NORMAL/IM-0022-0001.jpeg,Normal,Pneumonia,0.007232763338834047
+chest_xray/test/NORMAL/NORMAL2-IM-0195-0001.jpeg,Normal,Pneumonia,0.01016965787857771
+chest_xray/test/NORMAL/NORMAL2-IM-0259-0001.jpeg,Normal,Pneumonia,0.02595735713839531
+chest_xray/test/NORMAL/NORMAL2-IM-0374-0001-0002.jpeg,Normal,Pneumonia,0.028007520362734795
+chest_xray/test/NORMAL/NORMAL2-IM-0256-0001.jpeg,Normal,Pneumonia,0.02909075655043125
+chest_xray/test/NORMAL/NORMAL2-IM-0330-0001.jpeg,Normal,Pneumonia,0.03138043358922005
+chest_xray/test/NORMAL/IM-0091-0001.jpeg,Normal,Pneumonia,0.031618766486644745
+chest_xray/test/NORMAL/IM-0110-0001.jpeg,Normal,Pneumonia,0.03676946461200714
+chest_xray/test/NORMAL/NORMAL2-IM-0237-0001.jpeg,Normal,Pneumonia,0.043042849749326706

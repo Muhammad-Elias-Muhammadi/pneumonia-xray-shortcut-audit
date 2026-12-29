@@ -1,0 +1,11 @@
+variant,seed,members,Kermany eval,VinDr
+original,0,"convnext_tiny_tuned, resnet18_scratch, small_cnn",0.9860362787356322,0.7218237239769116
+original,1,"small_cnn, convnext_tiny_tuned, resnet18_scratch",0.9859464798850575,0.7208379272326351
+original,2,"small_cnn, resnet18_scratch, densenet121",0.9821749281609196,0.7257344834295351
+original,3,"small_cnn, resnet18_scratch, resnet18",0.9795258620689655,0.7253907516700175
+original,4,"convnext_tiny_tuned, resnet18_scratch, convnext_tiny",0.9900772270114943,0.7226408975938777
+uniform_q75,0,"densenet121, convnext_tiny, small_cnn",0.9857219827586207,0.7415591153771321
+uniform_q75,1,"convnext_tiny, resnet18_scratch, small_cnn",0.9810075431034482,0.7267527076982944
+uniform_q75,2,"resnet18, convnext_tiny, convnext_tiny_tuned",0.9927262931034483,0.7199429275569103
+uniform_q75,3,"convnext_tiny_tuned, densenet121, resnet18",0.9885955459770115,0.751222517673001
+uniform_q75,4,"convnext_tiny_tuned, resnet18_scratch, densenet121",0.9903915229885059,0.7344834295349894

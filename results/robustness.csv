@@ -1,0 +1,49 @@
+corruption,severity,trained on,AUC
+Gaussian noise,1,original,0.9781339798850575
+Gaussian noise,1,uniform_q75,0.9844198994252873
+Gaussian noise,2,original,0.9671336206896551
+Gaussian noise,2,uniform_q75,0.9334590517241379
+Gaussian noise,3,original,0.9577047413793103
+Gaussian noise,3,uniform_q75,0.6975574712643678
+Gaussian noise,4,original,0.9307650862068966
+Gaussian noise,4,uniform_q75,0.49995510057471265
+blur,1,original,0.9867995689655173
+blur,1,uniform_q75,0.9873832614942528
+blur,2,original,0.9854525862068966
+blur,2,uniform_q75,0.9865301724137931
+blur,3,original,0.9808279454022989
+blur,3,uniform_q75,0.982713721264368
+blur,4,original,0.9762931034482758
+blur,4,uniform_q75,0.9753502155172413
+contrast,1,original,0.9865750718390804
+contrast,1,uniform_q75,0.9852280890804598
+contrast,2,original,0.9849137931034483
+contrast,2,uniform_q75,0.9835219109195402
+contrast,3,original,0.9837015086206897
+contrast,3,uniform_q75,0.9806483477011494
+contrast,4,original,0.9677622126436782
+contrast,4,uniform_q75,0.9681663074712644
+rotation,1,original,0.9832974137931034
+rotation,1,uniform_q75,0.9866199712643678
+rotation,2,original,0.9833423132183908
+rotation,2,uniform_q75,0.9877873563218391
+rotation,3,original,0.9807381465517242
+rotation,3,uniform_q75,0.9875628591954024
+rotation,4,original,0.9722072557471264
+rotation,4,uniform_q75,0.9803789511494253
+occlusion box,1,original,0.9702765804597702
+occlusion box,1,uniform_q75,0.9793462643678161
+occlusion box,2,original,0.9635416666666667
+occlusion box,2,uniform_q75,0.9677173132183908
+occlusion box,3,original,0.962823275862069
+occlusion box,3,uniform_q75,0.9762931034482758
+occlusion box,4,original,0.9633171695402298
+occlusion box,4,uniform_q75,0.9640804597701149
+JPEG quality,1,original,0.985497485632184
+JPEG quality,1,uniform_q75,0.9870689655172413
+JPEG quality,2,original,0.9840607040229885
+JPEG quality,2,uniform_q75,0.9855872844827587
+JPEG quality,3,original,0.9817708333333333
+JPEG quality,3,uniform_q75,0.9858566810344828
+JPEG quality,4,original,0.9795707614942528
+JPEG quality,4,uniform_q75,0.9639457614942528

@@ -1,0 +1,15 @@
+{
+  "evaluation AUC":0.9860362787,
+  "AUC CI (patients)":[
+    0.9715690866,
+    0.9963478803
+  ],
+  "AUC CI (images)":[
+    0.9706756841,
+    0.9959768038
+  ],
+  "temperature":0.3559962966,
+  "ECE before":0.1586599527,
+  "ECE after":0.0294430796,
+  "screening threshold":0.7080827729
+}

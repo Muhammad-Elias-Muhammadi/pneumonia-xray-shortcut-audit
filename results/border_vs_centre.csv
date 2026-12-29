@@ -1,0 +1,15 @@
+trained on,masked,band (% of side),area hidden (%),AUC
+original,nothing,0,0,0.9860362787356322
+original,border hidden,5,19,0.9819055316091954
+original,centre hidden,5,19,0.9533943965517242
+original,border hidden,10,36,0.9776849856321839
+original,centre hidden,10,36,0.8357579022988506
+original,border hidden,15,51,0.9497575431034483
+original,centre hidden,15,51,0.7818336925287357
+uniform_q75,nothing,0,0,0.9856770833333334
+uniform_q75,border hidden,5,19,0.9868893678160919
+uniform_q75,centre hidden,5,19,0.9689295977011495
+uniform_q75,border hidden,10,36,0.9827586206896552
+uniform_q75,centre hidden,10,36,0.949353448275862
+uniform_q75,border hidden,15,51,0.91796875
+uniform_q75,centre hidden,15,51,0.9299568965517242
