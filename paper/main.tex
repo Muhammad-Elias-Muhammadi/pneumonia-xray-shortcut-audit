@@ -151,7 +151,7 @@ with continuous scores for the upper bound. The ensemble from seed 0 on the orig
 The AUC is given by the Mann–Whitney statistic between positive images $\mathcal P$ and negative images $\mathcal N$,
 \begin{equation}
   \widehat{\mathrm{AUC}} = \frac{1}{|\mathcal P|\,|\mathcal N|} \sum_{i \in \mathcal P} \sum_{j \in \mathcal N}
-  \Big[ \mathbb 1(s_i > s_j) + \tfrac12 \mathbb 1(s_i = s_j) \Big] .
+  \Big[ \mathbf{1}(s_i > s_j) + \tfrac12 \mathbf{1}(s_i = s_j) \Big] .
   \label{eq:auc}
 \end{equation}
 
